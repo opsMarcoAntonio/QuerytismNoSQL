@@ -1,4 +1,4 @@
-# Querotism
+# Querytism
 
 Trabalho Prático de Banco de Dados II (UFOP) — aplicação full-stack com MongoDB, Node.js e React.
 
