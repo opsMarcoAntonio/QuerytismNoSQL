@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Importando as fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Configuração do nosso Tema no Tailwind v4 */
+@theme {
+  --color-paper: #F9F9F6;
+  --color-ink: #2C2C2C;
+  --color-blood: #8B0000;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
